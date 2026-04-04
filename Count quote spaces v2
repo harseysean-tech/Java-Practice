@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+         String movieQuote = "";
+         Scanner input = new Scanner(System.in);
+         int numSpaces = 0;
+        
+         System.out.print("Enter your movie quote: ");
+         movieQuote = input.nextLine();
+         movieQuote = movieQuote.trim(); //trim method for unnecisary spaces (leading and trailing)
+         int stringLength = movieQuote.length();
+         
+
+         for(int i = 0; i < stringLength; i++) {
+            char ch = movieQuote.charAt(i);
+            if(ch == ' '){
+                numSpaces++;
+            }
+         }
+        System.out.println("The number of spaces is " + numSpaces);
+
+    }
+}
