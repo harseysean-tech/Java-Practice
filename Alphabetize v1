@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+         // Optional method example - String str1, str2, str3 str = "";
+         Scanner input = new Scanner(System.in);
+         System.out.print("Enter a string: ");
+         String str1 = input.nextLine();
+         System.out.print("Enter another string: ");
+         String str2 = input.nextLine();
+         System.out.print("Enter yet another string: ");
+         String str3 = input.nextLine();
+
+         // one approach is str1 = str1.toLowerCase(); ..and so on, uses more memory space
+
+         // chaining methods here - saying if theyre all in order as typed say strings are in alphabetical order
+         if(str1.toLowerCase().compareTo(str2.toLowerCase()) <= 0 &&
+         str2.toLowerCase().compareTo(str3.toLowerCase()) <= 0) {
+            System.out.println("The strings are in alphabetical order.");
+         } else {
+            System.out.println("The strings are NOT in alphabetical order."); //or theyre not in ABC order
+         }
+
+    }
+}
